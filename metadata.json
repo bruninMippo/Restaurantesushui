@@ -1,0 +1,7 @@
+{
+  "name": "Aroiêe Sushi - Premium Experience",
+  "description": "A luxury sushi restaurant website featuring a dark aesthetic with gold and red accents, complete with an AI Sushi Sommelier powered by Gemini.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
